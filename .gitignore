@@ -1,0 +1,16 @@
+# Foundry build outputs
+cache/
+out/
+
+# Foundry dependencies (install with: forge install foundry-rs/forge-std)
+lib/
+
+# Deployer key — NEVER commit
+deployer-key.json
+
+# Internal working files (not part of the public project)
+SUBMISSION-DRAFT.md
+portal-watch-state.md
+
+# Local demo / video scratch
+demo/
