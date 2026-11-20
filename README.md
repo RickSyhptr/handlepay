@@ -65,7 +65,8 @@ last step.
 
 ## Frontend
 
-`site/` — static `index.html` + `app.js`, ethers v6 via CDN, injected wallet
+`site/` — static `index.html` + `app.js`, ethers v6.13.0 vendored locally
+(`site/vendor/ethers.umd.min.js`, no CDN dependency), injected wallet
 only (`window.ethereum`). No server, no QR-code login, no session storage.
 
 Flow: connect wallet → enter handle / token (BNB or USDT
