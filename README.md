@@ -108,7 +108,7 @@ first, never unlimited).
   the handle owner in the same call.
 - Source verification on BscScan: pending (needs a free BscScan API key).
 - Website: GitHub Pages at `https://ricksyhptr.github.io/handlepay/`
-  (enable Pages on the `main` branch, `/site` folder, after pushing).
+  (enable Pages on the `main` branch, `/docs` folder, after pushing).
 
 ### `baw` deployment check (2026-11-18)
 
